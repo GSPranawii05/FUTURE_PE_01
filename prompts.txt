@@ -1,0 +1,41 @@
+Prompt 1 – Homepage Content Generation
+
+Create homepage content for a cafe named Brew Haven Cafe located in Tirupati, Andhra Pradesh.
+
+Include:
+Headline
+Sub-headline
+Introduction Paragraph
+
+Tone: Professional, welcoming, and customer-friendly.
+
+Generated Output:
+
+Headline: Sip Happiness, Share Moments
+
+Sub-Headline: Freshly brewed coffee, delicious treats, and a cozy atmosphere crafted for every coffee lover.
+
+Introduction: Brew Haven Cafe offers premium coffee, freshly baked delights, and a comfortable space where customers can relax, work, and connect with friends.
+
+------------------------------------------------
+
+Prompt 2 – Services Page Generation
+
+Create a services page for Brew Haven Cafe.
+
+Include:
+Specialty Coffee
+Fresh Bakery Items
+Fast Food & Snacks
+Cozy Workspace
+Online Ordering
+
+Tone: Professional and customer-focused.
+
+------------------------------------------------
+
+Prompt 3 – Call-To-Action Generation
+
+Generate three call-to-action sections for a cafe business.
+
+Tone: Persuasive and professional.
